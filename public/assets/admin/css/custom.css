@@ -1,0 +1,27 @@
+footer.sticky-footer {
+    position: relative;
+    min-height: 100px; /* Berikan tinggi minimal pada footer */
+}
+
+footer.sticky-footer .container {
+    position: relative; /* Untuk konteks positioning absolute pada copyright */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: inherit; /* Biarkan container mengisi tinggi footer */
+}
+
+footer.sticky-footer .copyright {
+    position: absolute;
+    bottom: 10px; /* Jarak dari bawah */
+    left: 50%; /* Posisikan tengah secara horizontal */
+    transform: translateX(-50%); /* Koreksi pergeseran akibat left: 50% */
+    text-align: center !important;
+}
+footer.sticky-footer .container .copyright { /* Lebih spesifik */
+    position: absolute !important;
+    bottom: 10px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    text-align: center !important;
+}
